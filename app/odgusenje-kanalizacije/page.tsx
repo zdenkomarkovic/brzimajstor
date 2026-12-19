@@ -8,7 +8,7 @@ import { CTASection } from "@/components/sections/CTASection";
 
 const TITLE = "Odgušenje kanalizacije Beograd – hitno 0-24";
 const DESCRIPTION =
-  "Odgušenje kanalizacije, sudopere, kade i WC šolje u Beogradu 0-24. Mašinsko odgušenje i čišćenje odvoda, brz izlazak na teren, garancija na rad.";
+  "Odgušenje i otpušavanje kanalizacije, sudopere, kade i WC šolje u Beogradu 0-24. Mašinsko čišćenje odvoda, brz izlazak na teren, garancija na rad.";
 
 export const metadata = buildMetadata({
   title: "Odgušenje kanalizacije Beograd 0-24",
@@ -44,6 +44,11 @@ const FAQ_ITEMS = [
     question: "Da li odgušujete i glavnu kanalizacionu šahtu, ne samo sudoperu?",
     answer:
       "Da, radimo odgušenje kako manjih odvoda u kuhinji i kupatilu, tako i glavne kanalizacione mreže i dvorišnih šahtova.",
+  },
+  {
+    question: "Da li je otpušavanje kanalizacije isto što i odgušenje?",
+    answer:
+      "Da, to su dva naziva za isti posao: uklanjanje začepljenja iz odvodnih cevi, sifona i kanalizacionih vodova.",
   },
   {
     question: "Koliko dugo traje odgušenje kanalizacije?",
@@ -118,6 +123,59 @@ export default function OdgusenjeKanalizacijePage() {
             </p>
           </div>
         </div>
+      </section>
+
+      <section className="mx-auto max-w-3xl px-4 pb-16 sm:px-6">
+        <h2 className="font-heading text-xl font-bold text-primary sm:text-2xl">
+          Odgušenje (otpušavanje) kanalizacije: kako izgleda posao
+        </h2>
+        <p className="mt-4 text-sm leading-relaxed text-primary/80">
+          Odgušenje, koje mnogi zovu i otpušavanje ili čišćenje kanalizacije,
+          počinje utvrđivanjem gde je začepljenje. Ako sporo ide samo jedan
+          odvod, na primer sudopera, problem je obično u sifonu ili u cevi
+          neposredno iza njega. Ako sporo ide više odvoda istovremeno, začepljenje
+          je dublje, u vertikali ili u glavnom vodu.
+        </p>
+        <p className="mt-4 text-sm leading-relaxed text-primary/80">
+          Za sifone i kraće cevi dovoljan je ručni alat. Za duže deonice koristi
+          se mašina sa spiralom, a kad se uzrok ne može utvrditi, cev se
+          pregleda kamerom. Tako ne pogađamo gde je problem, već ga vidimo i
+          rešavamo bez razbijanja zida ili poda.
+        </p>
+
+        <h2 className="mt-10 font-heading text-xl font-bold text-primary sm:text-2xl">
+          Najčešći uzroci začepljenja
+        </h2>
+        <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-primary/80">
+          <li>Masnoća i ostaci hrane u kuhinjskim odvodima.</li>
+          <li>Kosa, sapun i kamenac u kadi i tuš kabini.</li>
+          <li>Vlažne maramice, higijenski ulošci i drugi predmeti bačeni u WC šolju.</li>
+          <li>Koreni drveća u dvorišnim cevima.</li>
+          <li>Taloženje u starim cevima koje su odavno izgubile potreban pad.</li>
+        </ul>
+
+        <h2 className="mt-10 font-heading text-xl font-bold text-primary sm:text-2xl">
+          Šta ne raditi pre dolaska majstora
+        </h2>
+        <p className="mt-4 text-sm leading-relaxed text-primary/80">
+          Ne sipajte više hemijskih sredstava za odgušenje jedno za drugim, jer
+          ona mogu da oštete cevi i da budu opasna za kožu majstora koji
+          kasnije radi. Ako se voda vraća iz slivnika, ne koristite druge
+          odvode u stanu dok se problem ne reši, jer nastavljate da punite
+          zapušenu cev.
+        </p>
+        <p className="mt-4 text-sm leading-relaxed text-primary/80">
+          Slično, ako problem potiče iz slavine ili sifona, pogledajte i
+          stranice{" "}
+          <Link href="/zamena-slavina-i-baterija" className="font-semibold text-accent-dark hover:underline">
+            zamena slavina i baterija
+          </Link>{" "}
+          i{" "}
+          <Link href="/popravka-vodokotlica" className="font-semibold text-accent-dark hover:underline">
+            popravka vodokotlića
+          </Link>
+          .
+        </p>
       </section>
 
       <FAQ items={FAQ_ITEMS} title="Pitanja o odgušenju kanalizacije" />

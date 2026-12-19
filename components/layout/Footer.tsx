@@ -11,6 +11,7 @@ import {
   SITE_NAME,
   WORKING_HOURS,
 } from "@/lib/constants";
+import { EXTRA_SERVICES } from "@/lib/extraServices";
 
 function groupByMunicipality() {
   const groups = new Map<string, typeof LOCATIONS>();
@@ -58,6 +59,13 @@ export function Footer() {
                 </Link>
               </li>
             ))}
+            {EXTRA_SERVICES.map((s) => (
+              <li key={s.slug}>
+                <Link href={`/${s.slug}`} className="transition hover:text-accent">
+                  {s.label}
+                </Link>
+              </li>
+            ))}
           </ul>
         </div>
 
@@ -84,6 +92,11 @@ export function Footer() {
             <li>
               <Link href="/kontakt" className="transition hover:text-accent">
                 Kontakt
+              </Link>
+            </li>
+            <li>
+              <Link href="/politika-privatnosti" className="transition hover:text-accent">
+                Politika privatnosti
               </Link>
             </li>
           </ul>

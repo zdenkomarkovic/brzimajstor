@@ -58,6 +58,8 @@ export function Hero() {
               width={1000}
               height={667}
               priority
+              fetchPriority="high"
+              sizes="(max-width: 768px) 100vw, 50vw"
               className="h-auto w-full object-cover"
             />
           </div>

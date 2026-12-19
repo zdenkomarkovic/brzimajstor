@@ -6,6 +6,8 @@ import { CoverageArea } from "@/components/sections/CoverageArea";
 import { HowItWorks } from "@/components/sections/HowItWorks";
 import { FAQ } from "@/components/sections/FAQ";
 import { CTASection } from "@/components/sections/CTASection";
+import Link from "next/link";
+import { EXTRA_SERVICES } from "@/lib/extraServices";
 
 const FAQ_ITEMS = [
   {
@@ -96,6 +98,19 @@ export default function HomePage() {
             </div>
           </div>
         </div>
+
+        <ul className="mt-8 flex flex-wrap justify-center gap-2">
+          {EXTRA_SERVICES.map((s) => (
+            <li key={s.slug}>
+              <Link
+                href={`/${s.slug}`}
+                className="inline-block rounded-full border border-primary/15 px-4 py-2 text-sm font-medium text-primary transition hover:border-accent hover:text-accent-dark"
+              >
+                {s.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <HowItWorks />
