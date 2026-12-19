@@ -72,6 +72,16 @@ export function Footer() {
               </Link>
             </li>
             <li>
+              <Link href="/o-nama" className="transition hover:text-accent">
+                O nama
+              </Link>
+            </li>
+            <li>
+              <Link href="/cene" className="transition hover:text-accent">
+                Cene i garancija
+              </Link>
+            </li>
+            <li>
               <Link href="/kontakt" className="transition hover:text-accent">
                 Kontakt
               </Link>

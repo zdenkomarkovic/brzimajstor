@@ -2,7 +2,7 @@
 // Ove vrednosti se koriste za SEO, metadata, i prikaz kontakt podataka
 
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://majstor-bg.rs"
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.majstor-bg.rs"
 ).replace(/\/$/, "");
 
 export const SITE_NAME =

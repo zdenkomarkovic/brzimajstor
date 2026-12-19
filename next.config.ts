@@ -15,6 +15,11 @@ const nextConfig: NextConfig = {
     ],
   },
 
+  // Botovi trazi /favicon.ico; servira se postojeca app/icon.png ikona
+  async rewrites() {
+    return [{ source: "/favicon.ico", destination: "/icon.png" }];
+  },
+
   // Headers za bolju sigurnost
   async headers() {
     return [

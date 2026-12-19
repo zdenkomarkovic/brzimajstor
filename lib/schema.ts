@@ -26,6 +26,7 @@ export function buildServiceJsonLd({
     },
     provider: {
       "@type": "HomeAndConstructionBusiness",
+      "@id": `${SITE_URL}/#business`,
       name: BUSINESS_NAME,
       telephone: PHONE_E164,
       url: SITE_URL,

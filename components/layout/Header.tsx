@@ -8,6 +8,8 @@ import { PHONE_DISPLAY, PHONE_HREF, SERVICES, SITE_NAME } from "@/lib/constants"
 const NAV_LINKS = [
   { href: "/", label: "Početna" },
   ...SERVICES.map((s) => ({ href: `/${s.slug}`, label: s.shortTitle })),
+  { href: "/o-nama", label: "O nama" },
+  { href: "/cene", label: "Cene" },
   { href: "/kontakt", label: "Kontakt" },
 ];
 
